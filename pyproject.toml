@@ -29,10 +29,10 @@ classifiers = [
   "Topic :: Software Development :: Libraries :: Application Frameworks",
   "Topic :: System :: Distributed Computing",
 ]
-dependencies = ["pydantic>=2.13.4", "typer>=0.27.0", "rich>=15.0.0"]
+dependencies = ["pydantic>=2.14.4", "typer>=0.29.3", "rich>=15.0.0"]
 
 [project.optional-dependencies]
-dev = ["ruff>=0.16.0", "mypy>=2.3.0", "pytest>=9.1.1", "pytest-cov>=7.1.0"]
+dev = ["ruff>=0.17.6", "mypy>=2.4.1", "pytest>=9.2.0", "pytest-cov>=7.1.0"]
 
 [project.scripts]
 outbox-pattern = "outbox_pattern.cli:app"
